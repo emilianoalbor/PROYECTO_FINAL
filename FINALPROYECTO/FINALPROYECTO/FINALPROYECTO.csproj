@@ -47,6 +47,10 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="ACERCA_DE.cs" />
+    <Compile Include="ACERCA_DE.Designer.cs">
+      <DependentUpon>ACERCA_DE.cs</DependentUpon>
+    </Compile>
     <Compile Include="Form1.cs" />
     <Compile Include="Form1.Designer.cs">
       <DependentUpon>Form1.cs</DependentUpon>

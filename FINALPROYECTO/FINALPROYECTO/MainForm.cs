@@ -29,5 +29,20 @@ namespace FINALPROYECTO
 			// TODO: Add constructor code after the InitializeComponent() call.
 			//
 		}
+		
+		void Button1Click(object sender, EventArgs e)
+		{
+			if(textBox1.Text == "CBTIS217" || textBox2.Text == "1234")
+			{
+				MessageBox.Show("bienveni@ 😁😁😁");
+				Form1 t = new Form1();
+				t.Show();
+				this.Hide();
+			}
+			else 
+			{
+				MessageBox.Show("LO SIENTO, CONTRACEÑA O USUARIO INCORRECTO 😭😭😭");
+			}
+		}
 	}
 }

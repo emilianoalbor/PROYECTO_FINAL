@@ -34,7 +34,7 @@ namespace FINALPROYECTO
 		{
 			if(textBox1.Text == "CBTIS217" || textBox2.Text == "1234")
 			{
-				MessageBox.Show("bienveni@ 😁😁😁");
+				MessageBox.Show("bienvenid@ 😁😁😁");
 				Form1 t = new Form1();
 				t.Show();
 				this.Hide();

@@ -69,58 +69,66 @@ namespace FINALPROYECTO
 			// 
 			// label1
 			// 
-			this.label1.Location = new System.Drawing.Point(69, 35);
+			this.label1.Location = new System.Drawing.Point(52, 28);
+			this.label1.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label1.Name = "label1";
-			this.label1.Size = new System.Drawing.Size(32, 23);
+			this.label1.Size = new System.Drawing.Size(24, 19);
 			this.label1.TabIndex = 0;
 			this.label1.Text = "ID:";
 			// 
 			// label2
 			// 
-			this.label2.Location = new System.Drawing.Point(30, 58);
+			this.label2.Location = new System.Drawing.Point(22, 47);
+			this.label2.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label2.Name = "label2";
-			this.label2.Size = new System.Drawing.Size(100, 23);
+			this.label2.Size = new System.Drawing.Size(75, 19);
 			this.label2.TabIndex = 1;
 			this.label2.Text = "CODIGO:";
 			// 
 			// label3
 			// 
-			this.label3.Location = new System.Drawing.Point(26, 81);
+			this.label3.Location = new System.Drawing.Point(20, 66);
+			this.label3.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label3.Name = "label3";
-			this.label3.Size = new System.Drawing.Size(100, 23);
+			this.label3.Size = new System.Drawing.Size(75, 19);
 			this.label3.TabIndex = 2;
 			this.label3.Text = "NOMBRE:";
 			// 
 			// label4
 			// 
-			this.label4.Location = new System.Drawing.Point(6, 104);
+			this.label4.Location = new System.Drawing.Point(4, 84);
+			this.label4.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label4.Name = "label4";
-			this.label4.Size = new System.Drawing.Size(100, 23);
+			this.label4.Size = new System.Drawing.Size(75, 19);
 			this.label4.TabIndex = 3;
 			this.label4.Text = "CATEGORIA:";
 			// 
 			// groupBox1
 			// 
-			this.groupBox1.Location = new System.Drawing.Point(3, 2);
+			this.groupBox1.Location = new System.Drawing.Point(2, 2);
+			this.groupBox1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.groupBox1.Name = "groupBox1";
-			this.groupBox1.Size = new System.Drawing.Size(293, 197);
+			this.groupBox1.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+			this.groupBox1.Size = new System.Drawing.Size(220, 160);
 			this.groupBox1.TabIndex = 7;
 			this.groupBox1.TabStop = false;
 			this.groupBox1.Text = "groupBox1";
 			// 
 			// label7
 			// 
-			this.label7.Location = new System.Drawing.Point(34, 127);
+			this.label7.Location = new System.Drawing.Point(26, 103);
+			this.label7.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label7.Name = "label7";
-			this.label7.Size = new System.Drawing.Size(100, 23);
+			this.label7.Size = new System.Drawing.Size(75, 19);
 			this.label7.TabIndex = 4;
 			this.label7.Text = "PRECIO:";
 			// 
 			// label8
 			// 
-			this.label8.Location = new System.Drawing.Point(37, 150);
+			this.label8.Location = new System.Drawing.Point(28, 122);
+			this.label8.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label8.Name = "label8";
-			this.label8.Size = new System.Drawing.Size(100, 23);
+			this.label8.Size = new System.Drawing.Size(75, 19);
 			this.label8.TabIndex = 6;
 			this.label8.Text = "STOCK:";
 			// 
@@ -138,111 +146,120 @@ namespace FINALPROYECTO
 			this.groupBox2.Controls.Add(this.label3);
 			this.groupBox2.Controls.Add(this.label7);
 			this.groupBox2.Controls.Add(this.label4);
-			this.groupBox2.Location = new System.Drawing.Point(3, -4);
+			this.groupBox2.Location = new System.Drawing.Point(2, -3);
+			this.groupBox2.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.groupBox2.Name = "groupBox2";
-			this.groupBox2.Size = new System.Drawing.Size(293, 197);
+			this.groupBox2.Padding = new System.Windows.Forms.Padding(2, 2, 2, 2);
+			this.groupBox2.Size = new System.Drawing.Size(220, 160);
 			this.groupBox2.TabIndex = 7;
 			this.groupBox2.TabStop = false;
 			this.groupBox2.Text = "groupBox1";
 			// 
 			// txtStock
 			// 
-			this.txtStock.Location = new System.Drawing.Point(100, 150);
+			this.txtStock.Location = new System.Drawing.Point(75, 122);
+			this.txtStock.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.txtStock.Name = "txtStock";
-			this.txtStock.Size = new System.Drawing.Size(100, 22);
+			this.txtStock.Size = new System.Drawing.Size(76, 20);
 			this.txtStock.TabIndex = 12;
 			// 
 			// txtPrecio
 			// 
-			this.txtPrecio.Location = new System.Drawing.Point(101, 127);
+			this.txtPrecio.Location = new System.Drawing.Point(76, 103);
+			this.txtPrecio.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.txtPrecio.Name = "txtPrecio";
-			this.txtPrecio.Size = new System.Drawing.Size(100, 22);
+			this.txtPrecio.Size = new System.Drawing.Size(76, 20);
 			this.txtPrecio.TabIndex = 11;
 			// 
 			// txtCategoria
 			// 
-			this.txtCategoria.Location = new System.Drawing.Point(102, 104);
+			this.txtCategoria.Location = new System.Drawing.Point(76, 84);
+			this.txtCategoria.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.txtCategoria.Name = "txtCategoria";
-			this.txtCategoria.Size = new System.Drawing.Size(100, 22);
+			this.txtCategoria.Size = new System.Drawing.Size(76, 20);
 			this.txtCategoria.TabIndex = 10;
 			// 
 			// txtNombre
 			// 
-			this.txtNombre.Location = new System.Drawing.Point(103, 81);
+			this.txtNombre.Location = new System.Drawing.Point(77, 66);
+			this.txtNombre.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.txtNombre.Name = "txtNombre";
-			this.txtNombre.Size = new System.Drawing.Size(184, 22);
+			this.txtNombre.Size = new System.Drawing.Size(139, 20);
 			this.txtNombre.TabIndex = 9;
 			// 
 			// txtCodigo
 			// 
-			this.txtCodigo.Location = new System.Drawing.Point(103, 58);
+			this.txtCodigo.Location = new System.Drawing.Point(77, 47);
+			this.txtCodigo.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.txtCodigo.Name = "txtCodigo";
-			this.txtCodigo.Size = new System.Drawing.Size(184, 22);
+			this.txtCodigo.Size = new System.Drawing.Size(139, 20);
 			this.txtCodigo.TabIndex = 8;
 			// 
 			// txtId
 			// 
-			this.txtId.Location = new System.Drawing.Point(103, 36);
+			this.txtId.Location = new System.Drawing.Point(77, 29);
+			this.txtId.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.txtId.Name = "txtId";
-			this.txtId.Size = new System.Drawing.Size(184, 22);
+			this.txtId.Size = new System.Drawing.Size(139, 20);
 			this.txtId.TabIndex = 7;
 			// 
 			// label5
 			// 
-			this.label5.Location = new System.Drawing.Point(311, 35);
+			this.label5.Location = new System.Drawing.Point(233, 28);
+			this.label5.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
 			this.label5.Name = "label5";
-			this.label5.Size = new System.Drawing.Size(99, 23);
+			this.label5.Size = new System.Drawing.Size(74, 19);
 			this.label5.TabIndex = 8;
 			this.label5.Text = "BUSCAR:";
-			//this.label5.Click += new System.EventHandler(this.Label5Click);
 			// 
 			// txtBuscar
 			// 
-			this.txtBuscar.Location = new System.Drawing.Point(394, 32);
+			this.txtBuscar.Location = new System.Drawing.Point(296, 26);
+			this.txtBuscar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.txtBuscar.Name = "txtBuscar";
-			this.txtBuscar.Size = new System.Drawing.Size(150, 22);
+			this.txtBuscar.Size = new System.Drawing.Size(114, 20);
 			this.txtBuscar.TabIndex = 9;
-			//this.txtBuscar.TextChanged += new System.EventHandler(this.TextBox7TextChanged);
 			// 
 			// btnGuardar
 			// 
-			this.btnGuardar.Location = new System.Drawing.Point(320, 61);
+			this.btnGuardar.Location = new System.Drawing.Point(240, 50);
+			this.btnGuardar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.btnGuardar.Name = "btnGuardar";
-			this.btnGuardar.Size = new System.Drawing.Size(90, 23);
+			this.btnGuardar.Size = new System.Drawing.Size(68, 19);
 			this.btnGuardar.TabIndex = 10;
 			this.btnGuardar.Text = "GUARDAR";
 			this.btnGuardar.UseVisualStyleBackColor = true;
-			//this.btnGuardar.Click += new System.EventHandler(this.Button1Click);
+			//this.btnGuardar.Click += new System.EventHandler(this.BtnGuardarClick);
 			// 
 			// btnActualizar
 			// 
-			this.btnActualizar.Location = new System.Drawing.Point(320, 97);
+			this.btnActualizar.Location = new System.Drawing.Point(240, 79);
+			this.btnActualizar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.btnActualizar.Name = "btnActualizar";
-			this.btnActualizar.Size = new System.Drawing.Size(110, 23);
+			this.btnActualizar.Size = new System.Drawing.Size(82, 19);
 			this.btnActualizar.TabIndex = 11;
 			this.btnActualizar.Text = "ACTUALIZAR";
 			this.btnActualizar.UseVisualStyleBackColor = true;
-			//this.btnActualizar.Click += new System.EventHandler(this.Button2Click);
 			// 
 			// btnEliminar
 			// 
-			this.btnEliminar.Location = new System.Drawing.Point(437, 61);
+			this.btnEliminar.Location = new System.Drawing.Point(328, 50);
+			this.btnEliminar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.btnEliminar.Name = "btnEliminar";
-			this.btnEliminar.Size = new System.Drawing.Size(95, 23);
+			this.btnEliminar.Size = new System.Drawing.Size(71, 19);
 			this.btnEliminar.TabIndex = 13;
 			this.btnEliminar.Text = "ELIMINAR";
 			this.btnEliminar.UseVisualStyleBackColor = true;
-			//this.btnEliminar.Click += new System.EventHandler(this.Button3Click);
 			// 
 			// btnLimpiar
 			// 
-			this.btnLimpiar.Location = new System.Drawing.Point(470, 90);
+			this.btnLimpiar.Location = new System.Drawing.Point(352, 73);
+			this.btnLimpiar.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.btnLimpiar.Name = "btnLimpiar";
-			this.btnLimpiar.Size = new System.Drawing.Size(74, 23);
+			this.btnLimpiar.Size = new System.Drawing.Size(56, 19);
 			this.btnLimpiar.TabIndex = 14;
 			this.btnLimpiar.Text = "LIMPIAR";
 			this.btnLimpiar.UseVisualStyleBackColor = true;
-			//this.btnLimpiar.Click += new System.EventHandler(this.Button4Click);
 			// 
 			// dataGridView1
 			// 
@@ -254,10 +271,11 @@ namespace FINALPROYECTO
 									this.Column4,
 									this.Column5,
 									this.Column6});
-			this.dataGridView1.Location = new System.Drawing.Point(10, 216);
+			this.dataGridView1.Location = new System.Drawing.Point(8, 176);
+			this.dataGridView1.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.dataGridView1.Name = "dataGridView1";
 			this.dataGridView1.RowTemplate.Height = 24;
-			this.dataGridView1.Size = new System.Drawing.Size(618, 205);
+			this.dataGridView1.Size = new System.Drawing.Size(464, 167);
 			this.dataGridView1.TabIndex = 15;
 			// 
 			// Column1
@@ -292,9 +310,9 @@ namespace FINALPROYECTO
 			// 
 			// Gestion
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-			this.ClientSize = new System.Drawing.Size(636, 433);
+			this.ClientSize = new System.Drawing.Size(477, 352);
 			this.Controls.Add(this.dataGridView1);
 			this.Controls.Add(this.btnLimpiar);
 			this.Controls.Add(this.btnEliminar);
@@ -304,9 +322,9 @@ namespace FINALPROYECTO
 			this.Controls.Add(this.label5);
 			this.Controls.Add(this.groupBox2);
 			this.Controls.Add(this.groupBox1);
+			this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
 			this.Name = "Gestion";
 			this.Text = "Gestion";
-			//this.Load += new System.EventHandler(this.GestionLoad);
 			this.groupBox2.ResumeLayout(false);
 			this.groupBox2.PerformLayout();
 			((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).EndInit();

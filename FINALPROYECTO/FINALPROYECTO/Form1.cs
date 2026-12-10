@@ -34,16 +34,16 @@ namespace FINALPROYECTO
 		
 		void ToolStripButton1Click(object sender, EventArgs e)
 		{
-			MainForm f = new MainForm();
+			Gestion f = new Gestion();
              f.Show();
-             this.Close();
+             this.Hide();
 		}
 		
 		void ToolStripButton2Click(object sender, EventArgs e)
 		{
 			ACERCA_DE f = new ACERCA_DE();
 			f.Show();
-			this.Close();
+			this.Hide();
 		}
 		
 		void ToolStripButton3Click(object sender, EventArgs e)

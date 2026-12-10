@@ -87,10 +87,27 @@ namespace FINALPROYECTO
 
         private void btnEliminar_Click(object sender, EventArgs e)
         {
-            if (dataGridView1.CurrentRow == null ||
+           if (dataGridView1.CurrentRow == null ||
                 dataGridView1.CurrentRow.IsNewRow)
             {
-                MessageBox.Show("Selecciona un producto para eliminar.");
+                MessageBox.Show("Selecciona un producto para actualizar.");
+                return;
+            }
+
+            decimal precio;
+            int stock;
+
+            if (!decimal.TryParse(txtPrecio.Text, out precio))
+            {
+                MessageBox.Show("Escribe un precio válido.");
+                txtPrecio.Focus();
+                return;
+            }
+
+            if (!int.TryParse(txtStock.Text, out stock))
+            {
+                MessageBox.Show("Escribe un stock válido.");
+                txtStock.Focus();
                 return;
             }
 
@@ -99,8 +116,11 @@ namespace FINALPROYECTO
 
             if (filaVista != null)
             {
-                tabla.Rows.Remove(filaVista.Row);
-                dataGridView1.DataSource = tabla;
+                filaVista["CODIGO"] = txtCodigo.Text.Trim();
+                filaVista["NOMBRE"] = txtNombre.Text.Trim();
+                filaVista["CATEGORIA"] = txtCategoria.Text.Trim();
+                filaVista["PRECIO"] = precio;
+                filaVista["STOCK"] = stock;
             }
 
             LimpiarCampos();
@@ -179,5 +199,137 @@ namespace FINALPROYECTO
             txtStock.Clear();
             txtCodigo.Focus();
         }
+		
+		void BtnLimpiarClick(object sender, EventArgs e)
+		{
+			txtBuscar.Text="";
+			txtCategoria.Text="";
+			txtCodigo.Text="";
+			txtId.Text="";
+			txtNombre.Text="";
+			txtPrecio.Text="";
+			txtStock.Text="";
+		}
+		
+		void BtnActualizarClick(object sender, EventArgs e)
+		{
+			if (dataGridView1.CurrentRow == null ||
+                dataGridView1.CurrentRow.IsNewRow)
+            {
+                MessageBox.Show("Selecciona un producto para actualizar.");
+                return;
+            }
+
+            decimal precio;
+            int stock;
+
+            if (!decimal.TryParse(txtPrecio.Text, out precio))
+            {
+                MessageBox.Show("Escribe un precio válido.");
+                txtPrecio.Focus();
+                return;
+            }
+
+            if (!int.TryParse(txtStock.Text, out stock))
+            {
+                MessageBox.Show("Escribe un stock válido.");
+                txtStock.Focus();
+                return;
+            }
+
+            DataRowView filaVista =
+                dataGridView1.CurrentRow.DataBoundItem as DataRowView;
+
+            if (filaVista != null)
+            {
+                filaVista["CODIGO"] = txtCodigo.Text.Trim();
+                filaVista["NOMBRE"] = txtNombre.Text.Trim();
+                filaVista["CATEGORIA"] = txtCategoria.Text.Trim();
+                filaVista["PRECIO"] = precio;
+                filaVista["STOCK"] = stock;
+            }
+
+            LimpiarCampos();
+		}
+		
+		void BtnEliminarClick(object sender, EventArgs e)
+		{
+			if (dataGridView1.CurrentRow == null ||
+                dataGridView1.CurrentRow.IsNewRow)
+            {
+                MessageBox.Show("Selecciona un producto para actualizar.");
+                return;
+            }
+
+            decimal precio;
+            int stock;
+
+            if (!decimal.TryParse(txtPrecio.Text, out precio))
+            {
+                MessageBox.Show("Escribe un precio válido.");
+                txtPrecio.Focus();
+                return;
+            }
+
+            if (!int.TryParse(txtStock.Text, out stock))
+            {
+                MessageBox.Show("Escribe un stock válido.");
+                txtStock.Focus();
+                return;
+            }
+
+            DataRowView filaVista =
+                dataGridView1.CurrentRow.DataBoundItem as DataRowView;
+
+            if (filaVista != null)
+            {
+                filaVista["CODIGO"] = txtCodigo.Text.Trim();
+                filaVista["NOMBRE"] = txtNombre.Text.Trim();
+                filaVista["CATEGORIA"] = txtCategoria.Text.Trim();
+                filaVista["PRECIO"] = precio;
+                filaVista["STOCK"] = stock;
+            }
+
+            LimpiarCampos();
+		}
+		
+		void BtnGuardarClick(object sender, EventArgs e)
+		{
+			 decimal precio;
+            int stock;
+
+            if (!decimal.TryParse(txtPrecio.Text, out precio))
+            {
+                MessageBox.Show("Escribe un precio válido.");
+                txtPrecio.Focus();
+                return;
+            }
+
+            if (!int.TryParse(txtStock.Text, out stock))
+            {
+                MessageBox.Show("Escribe un stock válido.");
+                txtStock.Focus();
+                return;
+            }
+
+            int nuevoId = 1;
+            foreach (DataRow fila in tabla.Rows)
+            {
+                int id = Convert.ToInt32(fila["ID"]);
+                if (id >= nuevoId)
+                    nuevoId = id + 1;
+            }
+
+            tabla.Rows.Add(
+                nuevoId,
+                txtCodigo.Text.Trim(),
+                txtNombre.Text.Trim(),
+                txtCategoria.Text.Trim(),
+                precio,
+                stock
+            );
+
+            LimpiarCampos();
+		}
     }
 }

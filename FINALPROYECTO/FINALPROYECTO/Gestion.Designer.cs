@@ -57,13 +57,13 @@ namespace FINALPROYECTO
 			this.btnEliminar = new System.Windows.Forms.Button();
 			this.btnLimpiar = new System.Windows.Forms.Button();
 			this.dataGridView1 = new System.Windows.Forms.DataGridView();
-			this.button1 = new System.Windows.Forms.Button();
 			this.Column1 = new System.Windows.Forms.DataGridViewTextBoxColumn();
 			this.Column2 = new System.Windows.Forms.DataGridViewTextBoxColumn();
 			this.Column3 = new System.Windows.Forms.DataGridViewTextBoxColumn();
 			this.Column4 = new System.Windows.Forms.DataGridViewTextBoxColumn();
 			this.Column5 = new System.Windows.Forms.DataGridViewTextBoxColumn();
 			this.Column6 = new System.Windows.Forms.DataGridViewTextBoxColumn();
+			this.button1 = new System.Windows.Forms.Button();
 			this.groupBox2.SuspendLayout();
 			((System.ComponentModel.ISupportInitialize)(this.dataGridView1)).BeginInit();
 			this.SuspendLayout();
@@ -234,10 +234,10 @@ namespace FINALPROYECTO
 			// 
 			// btnActualizar
 			// 
-			this.btnActualizar.Location = new System.Drawing.Point(240, 79);
+			this.btnActualizar.Location = new System.Drawing.Point(240, 76);
 			this.btnActualizar.Margin = new System.Windows.Forms.Padding(2);
 			this.btnActualizar.Name = "btnActualizar";
-			this.btnActualizar.Size = new System.Drawing.Size(82, 19);
+			this.btnActualizar.Size = new System.Drawing.Size(76, 19);
 			this.btnActualizar.TabIndex = 11;
 			this.btnActualizar.Text = "ACTUALIZAR";
 			this.btnActualizar.UseVisualStyleBackColor = true;
@@ -256,10 +256,10 @@ namespace FINALPROYECTO
 			// 
 			// btnLimpiar
 			// 
-			this.btnLimpiar.Location = new System.Drawing.Point(352, 73);
+			this.btnLimpiar.Location = new System.Drawing.Point(663, -3);
 			this.btnLimpiar.Margin = new System.Windows.Forms.Padding(2);
 			this.btnLimpiar.Name = "btnLimpiar";
-			this.btnLimpiar.Size = new System.Drawing.Size(56, 19);
+			this.btnLimpiar.Size = new System.Drawing.Size(10, 19);
 			this.btnLimpiar.TabIndex = 14;
 			this.btnLimpiar.Text = "LIMPIAR";
 			this.btnLimpiar.UseVisualStyleBackColor = true;
@@ -282,17 +282,6 @@ namespace FINALPROYECTO
 			this.dataGridView1.Size = new System.Drawing.Size(647, 167);
 			this.dataGridView1.TabIndex = 15;
 			this.dataGridView1.CellContentClick += new System.Windows.Forms.DataGridViewCellEventHandler(this.DataGridView1CellContentClick);
-			// 
-			// button1
-			// 
-			this.button1.Location = new System.Drawing.Point(286, 99);
-			this.button1.Margin = new System.Windows.Forms.Padding(2);
-			this.button1.Name = "button1";
-			this.button1.Size = new System.Drawing.Size(78, 28);
-			this.button1.TabIndex = 16;
-			this.button1.Text = "REGRESAR";
-			this.button1.UseVisualStyleBackColor = true;
-			this.button1.Click += new System.EventHandler(this.Button1Click);
 			// 
 			// Column1
 			// 
@@ -329,6 +318,17 @@ namespace FINALPROYECTO
 			this.Column6.DataPropertyName = "STOCK";
 			this.Column6.HeaderText = "STOCK";
 			this.Column6.Name = "Column6";
+			// 
+			// button1
+			// 
+			this.button1.Location = new System.Drawing.Point(332, 71);
+			this.button1.Margin = new System.Windows.Forms.Padding(2);
+			this.button1.Name = "button1";
+			this.button1.Size = new System.Drawing.Size(78, 28);
+			this.button1.TabIndex = 16;
+			this.button1.Text = "REGRESAR";
+			this.button1.UseVisualStyleBackColor = true;
+			this.button1.Click += new System.EventHandler(this.Button1Click);
 			// 
 			// Gestion
 			// 

@@ -255,43 +255,46 @@ namespace FINALPROYECTO
 		
 		void BtnEliminarClick(object sender, EventArgs e)
 		{
-			if (dataGridView1.CurrentRow == null ||
-                dataGridView1.CurrentRow.IsNewRow)
-            {
-                MessageBox.Show("Selecciona un producto para actualizar.");
-                return;
-            }
+			// 1. Verificar que haya al menos una fila seleccionada
+if (dataGridView1.CurrentRow == null || dataGridView1.CurrentRow.IsNewRow)
+{
+    MessageBox.Show("Por favor, selecciona un producto de la tabla para eliminar.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+    return;
+}
 
-            decimal precio;
-            int stock;
+// 2. Pedir confirmación antes de borrar
+DialogResult respuesta = MessageBox.Show(
+    "¿Estás seguro de que deseas eliminar este registro?", 
+    "Confirmar eliminación", 
+    MessageBoxButtons.YesNo, 
+    MessageBoxIcon.Question
+);
 
-            if (!decimal.TryParse(txtPrecio.Text, out precio))
-            {
-                MessageBox.Show("Escribe un precio válido.");
-                txtPrecio.Focus();
-                return;
-            }
+if (respuesta == DialogResult.Yes)
+{
+    // 3. Eliminar la fila del DataTable enlazado (o directo del DataGridView)
+    DataRowView filaSeleccionada = dataGridView1.CurrentRow.DataBoundItem as DataRowView;
 
-            if (!int.TryParse(txtStock.Text, out stock))
-            {
-                MessageBox.Show("Escribe un stock válido.");
-                txtStock.Focus();
-                return;
-            }
+    if (filaSeleccionada != null)
+    {
+        filaSeleccionada.Row.Delete();
+    }
+    else
+    {
+        dataGridView1.Rows.Remove(dataGridView1.CurrentRow);
+    }
 
-            DataRowView filaVista =
-                dataGridView1.CurrentRow.DataBoundItem as DataRowView;
+    // 4. Limpiar los cuadros de texto por si tenían cargados esos datos
+    txtId.Clear();
+    txtCodigo.Clear();
+    txtNombre.Clear();
+    txtCategoria.Clear();
+    txtPrecio.Clear();
+    txtStock.Clear();
 
-            if (filaVista != null)
-            {
-                filaVista["CODIGO"] = txtCodigo.Text.Trim();
-                filaVista["NOMBRE"] = txtNombre.Text.Trim();
-                filaVista["CATEGORIA"] = txtCategoria.Text.Trim();
-                filaVista["PRECIO"] = precio;
-                filaVista["STOCK"] = stock;
-            }
+    MessageBox.Show("Registro eliminado correctamente.", "Éxito", MessageBoxButtons.OK, MessageBoxIcon.Information);
+}
 
-            LimpiarCampos();
 		}
 		
 		void BtnGuardarClick(object sender, EventArgs e)

@@ -331,5 +331,12 @@ namespace FINALPROYECTO
 
             LimpiarCampos();
 		}
+		
+		void Button1Click(object sender, EventArgs e)
+		{
+			Form1 t = new Form1();
+			t.Show();
+			this.Hide();
+		}
     }
 }

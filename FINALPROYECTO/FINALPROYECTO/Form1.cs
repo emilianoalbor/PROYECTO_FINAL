@@ -50,7 +50,7 @@ namespace FINALPROYECTO
 		{
 			MainForm f = new MainForm();
              f.Show();
-             this.Close();
+             this.Hide();
 		}
 		
 		void ToolStripButton4Click(object sender, EventArgs e)

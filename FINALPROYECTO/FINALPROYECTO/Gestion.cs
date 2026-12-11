@@ -63,6 +63,7 @@ namespace FINALPROYECTO
             );
 
             LimpiarCampos();
+             txtCodigo.Focus();
         }
 
         private void btnBuscar_Click(object sender, EventArgs e)
@@ -295,41 +296,76 @@ namespace FINALPROYECTO
 		
 		void BtnGuardarClick(object sender, EventArgs e)
 		{
-			 decimal precio;
-            int stock;
+			// 1. Validar que los campos de texto no estén vacíos
+		if (string.IsNullOrWhiteSpace(txtCodigo.Text) || 
+		    string.IsNullOrWhiteSpace(txtNombre.Text) || 
+		    string.IsNullOrWhiteSpace(txtCategoria.Text))
+		{
+		    MessageBox.Show("Por favor, llena Código, Nombre y Categoría.", "Aviso", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+		    return;
+		}
+		
+		// 2. Validar Precio y Stock
+		decimal precio;
+		int stock;
+		
+		if (!decimal.TryParse(txtPrecio.Text, out precio) || precio < 0)
+		{
+		    MessageBox.Show("Escribe un precio válido.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+		    txtPrecio.Focus();
+		    return;
+		}
+		
+		if (!int.TryParse(txtStock.Text, out stock) || stock < 0)
+		{
+		    MessageBox.Show("Escribe un stock válido.", "Error", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+		    txtStock.Focus();
+		    return;
+		}
+		
+		// 3. Obtener el DataTable que está conectado al DataGridView
+		DataTable dt = dataGridView1.DataSource as DataTable;
+		
+		if (dt != null)
+		{
+		    // Calcular el ID automático
+		    int nuevoId = 1;
+		    foreach (DataRow fila in dt.Rows)
+		    {
+		        if (fila[0] != DBNull.Value)
+		        {
+		            int idActual = Convert.ToInt32(fila[0]);
+		            if (idActual >= nuevoId)
+		            {
+		                nuevoId = idActual + 1;
+		            }
+		        }
+		    }
+		
+		    // Agregar la fila al DataTable (se reflejará solo en el DataGridView)
+		    dt.Rows.Add(
+		        nuevoId,
+		        txtCodigo.Text.Trim(),
+		        txtNombre.Text.Trim(),
+		        txtCategoria.Text.Trim(),
+		        precio,
+		        stock
+		    );
+		}
+		else
+		{
+		    MessageBox.Show("El DataSource no es un DataTable directo. Revisa cómo lo conectaste.");
+		}
+		
+		// 4. Limpiar los cuadros de texto
+		txtId.Clear();
+		txtCodigo.Clear();
+		txtNombre.Clear();
+		txtCategoria.Clear();
+		txtPrecio.Clear();
+		txtStock.Clear();
+		txtCodigo.Focus();
 
-            if (!decimal.TryParse(txtPrecio.Text, out precio))
-            {
-                MessageBox.Show("Escribe un precio válido.");
-                txtPrecio.Focus();
-                return;
-            }
-
-            if (!int.TryParse(txtStock.Text, out stock))
-            {
-                MessageBox.Show("Escribe un stock válido.");
-                txtStock.Focus();
-                return;
-            }
-
-            int nuevoId = 1;
-            foreach (DataRow fila in tabla.Rows)
-            {
-                int id = Convert.ToInt32(fila["ID"]);
-                if (id >= nuevoId)
-                    nuevoId = id + 1;
-            }
-
-            tabla.Rows.Add(
-                nuevoId,
-                txtCodigo.Text.Trim(),
-                txtNombre.Text.Trim(),
-                txtCategoria.Text.Trim(),
-                precio,
-                stock
-            );
-
-            LimpiarCampos();
 		}
 		
 		void Button1Click(object sender, EventArgs e)
@@ -337,6 +373,11 @@ namespace FINALPROYECTO
 			Form1 t = new Form1();
 			t.Show();
 			this.Hide();
+		}
+		
+		void DataGridView1CellContentClick(object sender, DataGridViewCellEventArgs e)
+		{
+			
 		}
     }
 }

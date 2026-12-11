@@ -56,7 +56,7 @@ namespace FINALPROYECTO
 
 						if (existe > 0)
 						{
-							MessageBox.Show("bienveni@ 😁😁😁", "Acceso correcto", MessageBoxButtons.OK, MessageBoxIcon.Information);
+							MessageBox.Show("bienvenid@ 😁😁😁", "Acceso correcto", MessageBoxButtons.OK, MessageBoxIcon.Information);
 							
 							Form1 t = new Form1();
 							t.FormClosed += (s, args) => Application.Exit();
